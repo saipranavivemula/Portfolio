@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sai Pranavi Vemula – ISE student at VVCE Mysore. Eager to learn, build and solve real-world challenges." />
+  <meta name="author" content="Sai Pranavi Vemula" />
+  <title>Sai Pranavi Vemula | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>SPV<span class="logo-bracket">/&gt;</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn-resume" id="resumeBtn" onclick="alert('Resume coming soon! 🚀'); return false;"><i class="fas fa-download"></i> Resume</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge reveal"><span class="badge-dot"></span> Open to opportunities</div>
+      <h1 class="hero-title reveal">Hi, I'm <span class="highlight">Sai Pranavi</span><br />
+        <span class="hero-sub"><span id="typed-text"></span><span class="cursor-blink">|</span></span>
+      </h1>
+      <p class="hero-tagline reveal">Eager to learn, build and solve real-world challenges</p>
+      <div class="hero-meta reveal">
+        <span><i class="fas fa-map-marker-alt"></i> Mysore, Karnataka</span>
+        <span><i class="fas fa-graduation-cap"></i> ISE Student @ VVCE</span>
+      </div>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+        <a href="#contact" class="btn-secondary"><i class="fas fa-paper-plane"></i> Get in Touch</a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="mailto:saipranavivemula6@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/sai-pranavi-vemula" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/saipranavivemula" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-ring ring-1"></div>
+      <div class="orbit-ring ring-2"></div>
+      <div class="orbit-ring ring-3"></div>
+      <div class="glowing-avatar">
+        <div class="avatar-inner"><i class="fas fa-code"></i></div>
+        <div class="orbit-dot dot-1"></div>
+        <div class="orbit-dot dot-2"></div>
+        <div class="orbit-dot dot-3"></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <p>Scroll Down</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who am I?</span>
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-intro">I'm <strong>Sai Pranavi Vemula</strong>, a B.E. student in <strong>Information Science and Engineering</strong> at <em>Vidyavardhaka College of Engineering, Mysore</em>.</p>
+          <p>With a strong academic foundation (CGPA: <span class="highlight">9.22</span>), I'm passionate about building software solutions that create real-world impact — from GUI applications in Java to database-driven systems.</p>
+          <p>I believe in learning by doing — every project deepens my understanding and sharpens my problem-solving abilities.</p>
+          <div class="about-highlights">
+            <div class="highlight-card"><i class="fas fa-star"></i><div><strong>9.22</strong><span>CGPA</span></div></div>
+            <div class="highlight-card"><i class="fas fa-project-diagram"></i><div><strong>1+</strong><span>Projects</span></div></div>
+            <div class="highlight-card"><i class="fas fa-certificate"></i><div><strong>1+</strong><span>Certifications</span></div></div>
+          </div>
+        </div>
+        <div class="about-education reveal">
+          <div class="edu-card glass-card">
+            <div class="edu-icon"><i class="fas fa-university"></i></div>
+            <div class="edu-details">
+              <span class="edu-degree">B.E. – Information Science &amp; Engineering</span>
+              <span class="edu-college">Vidyavardhaka College of Engineering</span>
+              <span class="edu-location"><i class="fas fa-map-pin"></i> Mysore, Karnataka</span>
+              <div class="edu-meta">
+                <span><i class="fas fa-calendar-alt"></i> 2024 – 2028</span>
+                <span><i class="fas fa-award"></i> CGPA: 9.22</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I know</span>
+        <h2 class="section-title">Technical <span class="highlight">Skills</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal glass-card">
+          <div class="skill-cat-header"><i class="fas fa-code skill-cat-icon"></i><h3>Programming</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">C</span><span class="skill-tag">Java</span><span class="skill-tag">Python</span>
+          </div>
+        </div>
+        <div class="skill-category reveal glass-card">
+          <div class="skill-cat-header"><i class="fas fa-globe skill-cat-icon"></i><h3>Web Technologies</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span><span class="skill-tag">CSS</span>
+          </div>
+        </div>
+        <div class="skill-category reveal glass-card">
+          <div class="skill-cat-header"><i class="fas fa-database skill-cat-icon"></i><h3>Databases</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">Oracle SQL</span>
+          </div>
+        </div>
+        <div class="skill-category reveal glass-card">
+          <div class="skill-cat-header"><i class="fas fa-tools skill-cat-icon"></i><h3>Tools &amp; IDEs</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">VS Code</span><span class="skill-tag">Eclipse IDE</span>
+          </div>
+        </div>
+        <div class="skill-category reveal glass-card">
+          <div class="skill-cat-header"><i class="fas fa-comments skill-cat-icon"></i><h3>Soft Skills</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag soft">Communication</span><span class="skill-tag soft">Problem Solving</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass-card reveal">
+          <div class="project-card-top">
+            <div class="project-icon-wrap"><i class="fas fa-money-check-alt"></i></div>
+            <div class="project-status completed"><span class="status-dot"></span> Completed</div>
+          </div>
+          <h3 class="project-title">Employee Payroll System</h3>
+          <p class="project-one-liner">Payroll management system using Java Swing for salary calculation and payslip generation.</p>
+          <p class="project-desc">A Java Swing-based payroll system that manages employee data and computes salaries. Features GUI interfaces with payroll logic to generate accurate payslips efficiently.</p>
+          <div class="project-tech">
+            <span class="tech-badge">Java</span><span class="tech-badge">Java Swing</span><span class="tech-badge">Eclipse IDE</span>
+          </div>
+          <div class="project-links">
+            <span class="project-link-na"><i class="fab fa-github"></i> Not Available</span>
+            <span class="project-link-na"><i class="fas fa-external-link-alt"></i> Not Available</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Recognition</span>
+        <h2 class="section-title">Achievements &amp; <span class="highlight">Certifications</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+          <div class="achievement-details">
+            <span class="achievement-type">Certification</span>
+            <h3>Introduction to Java</h3>
+            <p>Completed a foundational certification covering core Java concepts, OOP principles and application development.</p>
+          </div>
+          <div class="achievement-badge"><i class="fab fa-java"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's connect</span>
+        <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-tagline">Have a project in mind or just want to say hi? I'm always open to new opportunities and collaborations.</p>
+          <div class="contact-items">
+            <a href="mailto:saipranavivemula6@gmail.com" class="contact-item glass-card">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div><span class="contact-item-label">Email</span><span class="contact-item-value">saipranavivemula6@gmail.com</span></div>
+            </a>
+            <a href="https://www.linkedin.com/in/sai-pranavi-vemula" target="_blank" class="contact-item glass-card">
+              <div class="contact-item-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div><span class="contact-item-label">LinkedIn</span><span class="contact-item-value">sai-pranavi-vemula</span></div>
+            </a>
+            <a href="https://github.com/saipranavivemula" target="_blank" class="contact-item glass-card">
+              <div class="contact-item-icon"><i class="fab fa-github"></i></div>
+              <div><span class="contact-item-label">GitHub</span><span class="contact-item-value">saipranavivemula</span></div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form glass-card" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nameInput">Your Name</label>
+              <div class="input-wrap"><i class="fas fa-user"></i><input type="text" id="nameInput" name="name" placeholder="Jane Doe" required /></div>
+            </div>
+            <div class="form-group">
+              <label for="emailInput">Your Email</label>
+              <div class="input-wrap"><i class="fas fa-envelope"></i><input type="email" id="emailInput" name="email" placeholder="jane@example.com" required /></div>
+            </div>
+            <div class="form-group">
+              <label for="subjectInput">Subject</label>
+              <div class="input-wrap"><i class="fas fa-tag"></i><input type="text" id="subjectInput" name="subject" placeholder="Project Collaboration" required /></div>
+            </div>
+            <div class="form-group">
+              <label for="messageInput">Message</label>
+              <div class="input-wrap textarea-wrap"><i class="fas fa-comment-alt"></i><textarea id="messageInput" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea></div>
+            </div>
+            <button type="submit" class="btn-send" id="sendBtn">
+              <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="btn-sending" style="display:none"><i class="fas fa-circle-notch fa-spin"></i> Sending…</span>
+            </button>
+            <div class="form-feedback" id="formFeedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="nav-logo"><span class="logo-bracket">&lt;</span>SPV<span class="logo-bracket">/&gt;</span></span>
+        <p>Sai Pranavi Vemula<br />ISE Student · VVCE Mysore</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="mailto:saipranavivemula6@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/sai-pranavi-vemula" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/saipranavivemula" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Sai Pranavi Vemula. Crafted with <span class="heart">♥</span> and code.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
